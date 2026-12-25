@@ -1,0 +1,52 @@
+{
+	"n": 144,
+	"slug": "144-reported-speech",
+	"title": {
+		"en": "Reported speech",
+		"ua": "Непряма мова: твердження, запитання, прохання"
+	},
+	"short": {
+		"en": "Reported speech tells what somebody said without repeating the exact words. After said or asked in the past, the tense usually moves one step back: \"I am busy\" becomes \"He said he was busy.\" Questions take the word order of a statement: \"She asked where I lived.\" Requests use to: \"Mom asked me to close the window.\" Pronouns and time words change according to who is speaking and when.",
+		"ua": "Непряма мова передає чиїсь слова не дослівно. Якщо said чи asked стоїть у минулому, час зазвичай відступає на крок назад: «I am busy» перетворюється на «He said he was busy» (він сказав, що зайнятий). Запитання мають порядок слів, як у твердженні: «She asked where I lived» (вона запитала, де я живу). Прохання передаємо з to: «Mom asked me to close the window». Займенники та слова часу змінюються залежно від того, хто й коли говорить."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "We often pass on news, questions and requests: what the teacher said, what a friend asked, what parents told us to do. In Ukrainian the tense usually stays as it was: «Він сказав, що зайнятий». In English it usually changes, and questions lose their question order. Tasks in the НМТ often test these changes.",
+			"rules": "When the reporting verb is in the past (said, told, asked), the speaker looks back, so the verb moves back in time. Present Simple becomes Past Simple, Present Continuous becomes Past Continuous, Present Perfect and Past Simple usually become Past Perfect. Will becomes would, can becomes could, may becomes might, must often becomes had to. A yes/no question starts with if or whether, a wh-question keeps its question word, and both have subject before verb, without do, does or did.",
+			"method": "Say and tell: tell needs a person (\"She told me\"), say does not (\"She said that\"; \"She said to me\"). Ask is used for questions and requests. Statement: \"I like tea\" becomes \"He said he liked tea.\" Question: \"Do you like tea?\" becomes \"He asked if I liked tea.\" Request or order: \"Open your books\" becomes \"She told us to open our books\"; \"Don't shout\" becomes \"She told us not to shout.\" Time and place words: now becomes then, today becomes that day, yesterday becomes the day before, tomorrow becomes the next day, here becomes there.",
+			"example": "First decide what you are reporting: a statement, a question or a request. Then choose the verb: said or told, asked, asked or told somebody to. Next, move the tense one step back, change pronouns and time words, and check the word order. A reported question ends with a full stop, unless the whole sentence is itself a question.",
+			"mistakes": "Task: report the words: Olena asked me, \"Where did you buy this bag?\" Solution: it is a wh-question, so we keep where and use statement word order without did. The words this bag become that bag, and did you buy, which is Past Simple, becomes had bought. The pronoun you becomes I. Answer: Olena asked me where I had bought that bag. Try it: \"Are you hungry?\" Dad asked me. Report it. (Answer: Dad asked me if I was hungry.)",
+			"practice": "Do not say \"He said me\": say \"He told me\" or \"He said to me\". Do not keep question order: not \"She asked where did I live\". The shift is not always required: after says or has said the tense stays, and a fact that is still true may stay in the present: \"He said that Lviv is in the west.\" Past Simple often stays as it is in everyday speech. Harder reporting verbs, such as suggest or deny, are not covered here.",
+			"related": "Past Perfect: the past before the past (#76); Present Perfect or Past Simple (#73); Modal verbs: obligation, advice, permission (#109)"
+		},
+		"ua": {
+			"idea": "Ми часто переказуємо новини, запитання й прохання: що сказав учитель, про що спитав друг, що доручили батьки. Українською час зазвичай лишається таким, як був: «Він сказав, що зайнятий». В англійській він здебільшого змінюється, а запитання втрачає питальний порядок слів. Завдання НМТ часто перевіряють саме ці зміни.",
+			"rules": "Коли дієслово, що вводить чужі слова, стоїть у минулому (said, told, asked), мовець дивиться назад, тому дієслово відсувається в минуле. Present Simple стає Past Simple, Present Continuous стає Past Continuous, Present Perfect і Past Simple зазвичай стають Past Perfect. Will стає would, can стає could, may стає might, must часто стає had to. Загальне запитання вводимо словом if або whether, спеціальне зберігає своє питальне слово, і в обох підмет стоїть перед присудком, без do, does чи did.",
+			"method": "Say і tell: після tell обов’язково називаємо людину («She told me»), після say ні («She said that»; «She said to me»). Ask уживаємо для запитань і прохань. Твердження: «I like tea» стає «He said he liked tea». Запитання: «Do you like tea?» стає «He asked if I liked tea». Прохання чи наказ: «Open your books» стає «She told us to open our books», а «Don't shout» стає «She told us not to shout». Слова часу й місця: now стає then, today стає that day, yesterday стає the day before, tomorrow стає the next day, here стає there.",
+			"example": "Спочатку визначте, що передаєте: твердження, запитання чи прохання. Далі виберіть дієслово: said або told, asked, asked чи told somebody to. Потім відсуньте час на крок назад, змініть займенники та слова часу й перевірте порядок слів. Непряме запитання закінчується крапкою, якщо все речення саме не є запитанням.",
+			"mistakes": "Завдання: передайте слова непрямою мовою: Olena asked me, «Where did you buy this bag?». Розв’язання: це спеціальне запитання, тому зберігаємо where і ставимо порядок слів твердження без did. This bag стає that bag, а did you buy (Past Simple) стає had bought. You змінюємо на I. Відповідь: Olena asked me where I had bought that bag. Спробуйте самі: «Are you hungry?» Dad asked me. Передайте це непрямою мовою. (Відповідь: Dad asked me if I was hungry.)",
+			"practice": "Не кажіть «He said me»: правильно «He told me» або «He said to me». Не лишайте питальний порядок слів: не «She asked where did I live». Зсув потрібен не завжди: після says чи has said час не змінюється, а факт, який досі правдивий, може стояти в теперішньому: «He said that Lviv is in the west». Past Simple у розмові часто лишають без змін. Складніші дієслова передавання, як-от suggest чи deny, тут не розглядаються.",
+			"related": "Past Perfect: минуле перед минулим (#76); Present Perfect і Past Simple (#73); Модальні дієслова: must, have to, should, can, may (#109)"
+		}
+	}
+}

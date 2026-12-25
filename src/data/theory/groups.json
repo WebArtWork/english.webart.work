@@ -1,0 +1,114 @@
+[
+	{
+		"id": "nouns-and-articles",
+		"label": "Nouns and articles",
+		"labelUa": "Іменник і артикль",
+		"from": 1,
+		"to": 16
+	},
+	{
+		"id": "pronouns-determiners-and-quantifiers",
+		"label": "Pronouns, determiners and quantifiers",
+		"labelUa": "Займенники, означальні слова та слова кількості",
+		"from": 17,
+		"to": 28
+	},
+	{
+		"id": "adjectives-and-adverbs",
+		"label": "Adjectives and adverbs",
+		"labelUa": "Прикметник і прислівник",
+		"from": 29,
+		"to": 38
+	},
+	{
+		"id": "present-and-past-tenses",
+		"label": "Present and past tenses",
+		"labelUa": "Теперішні та минулі часи",
+		"from": 65,
+		"to": 82
+	},
+	{
+		"id": "ways-to-talk-about-the-future",
+		"label": "Ways to talk about the future",
+		"labelUa": "Способи вираження майбутнього",
+		"from": 83,
+		"to": 94
+	},
+	{
+		"id": "passive-voice-and-have-something-done",
+		"label": "Passive voice and \"have something done\"",
+		"labelUa": "Пасивний стан і конструкція have something done",
+		"from": 95,
+		"to": 106
+	},
+	{
+		"id": "modal-verbs",
+		"label": "Modal verbs",
+		"labelUa": "Модальні дієслова",
+		"from": 107,
+		"to": 120
+	},
+	{
+		"id": "conditional-sentences-and-wishes",
+		"label": "Conditional sentences and wishes",
+		"labelUa": "Умовні речення та побажання",
+		"from": 121,
+		"to": 132
+	},
+	{
+		"id": "gerund-infinitive-and-participles",
+		"label": "Gerund, infinitive and participles",
+		"labelUa": "Герундій, інфінітив і дієприкметник",
+		"from": 133,
+		"to": 142
+	},
+	{
+		"id": "reported-speech",
+		"label": "Reported speech",
+		"labelUa": "Непряма мова",
+		"from": 143,
+		"to": 152
+	},
+	{
+		"id": "complex-sentences-and-linking-words",
+		"label": "Complex sentences and linking words",
+		"labelUa": "Складні речення та слова-зв’язки",
+		"from": 153,
+		"to": 162
+	},
+	{
+		"id": "vocabulary-by-theme",
+		"label": "Vocabulary by theme",
+		"labelUa": "Лексика за темами",
+		"from": 163,
+		"to": 190
+	},
+	{
+		"id": "word-formation",
+		"label": "Word formation",
+		"labelUa": "Словотвір",
+		"from": 191,
+		"to": 204
+	},
+	{
+		"id": "collocations-phrasal-verbs-idioms-confus",
+		"label": "Collocations, phrasal verbs, idioms, confusing words",
+		"labelUa": "Сталі словосполучення, фразові дієслова, ідіоми, слова, які легко сплутати",
+		"from": 205,
+		"to": 220
+	},
+	{
+		"id": "reading-strategies-and-text-types",
+		"label": "Reading strategies and text types",
+		"labelUa": "Стратегії читання та типи текстів",
+		"from": 229,
+		"to": 240
+	},
+	{
+		"id": "use-of-english-tasks-with-gaps",
+		"label": "Use of English: tasks with gaps",
+		"labelUa": "Використання мови: завдання з пропусками",
+		"from": 241,
+		"to": 250
+	}
+]

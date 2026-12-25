@@ -1,0 +1,63 @@
+{
+	"name": "English",
+	"title": "English | Learn it, practise it, prove it",
+	"description": "English for Ukrainian school students and the НМТ exam: {theories} lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"siteUrl": "https://english.webart.work",
+	"image": "/seo/cover.jpg",
+	"logo": "/logo.svg",
+	"pages": {
+		"/theory": {
+			"title": "English theories",
+			"description": "Explore all {theories} English theories across {topics} topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short English theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full English theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "English practice",
+			"description": "English questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "English climb",
+			"description": "English questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "English World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How English handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the English learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for English.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your English profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

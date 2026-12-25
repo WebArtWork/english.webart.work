@@ -1,0 +1,52 @@
+{
+	"n": 96,
+	"slug": "096-passive-voice-simple-tenses-and-modals",
+	"title": {
+		"en": "Passive voice: simple tenses and modals",
+		"ua": "Пасивний стан у простих часах і з модальними дієсловами"
+	},
+	"short": {
+		"en": "In the passive voice the subject does not do the action but receives it. The form is be + past participle: The school is cleaned every day. The museum was built in 1905. The homework must be done. Am, is, are show the present, was and were show the past, and after a modal verb we use be. If it is important who did the action, add by: The song was written by my friend.",
+		"ua": "У пасивному стані (passive voice) підмет не виконує дію, а зазнає її. Форма: be + третя форма дієслова: «The school is cleaned every day» (школу прибирають щодня), «The museum was built in 1905», «The homework must be done». Am, is, are показують теперішній час, was і were минулий, а після модального дієслова ставлять be. Якщо важливо, хто виконав дію, додають by: «The song was written by my friend»."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Signs, news, rules and science texts often speak about what happens to things, not about who does it: The shop is closed on Sundays. Phones must be switched off. Such texts appear in НМТ reading and use of English. Ukrainian often says this with forms like «школу збудовано» or «тут продають квитки».",
+			"rules": "In an active sentence the doer is the subject: Our class planted these trees. In the passive the object moves to the first place and becomes the subject: These trees were planted by our class. We use the passive when the doer is unknown, obvious or less important than the action or thing. The tense does not disappear: it moves into the verb be. Compare: They repair bikes here and Bikes are repaired here; They repaired my bike and My bike was repaired.",
+			"method": "Passive = be + past participle (the third form). Present Simple: am, is, are + third form: English is spoken here. Past Simple: was, were + third form: The letters were sent. Modal verbs: modal + be + third form: It can be repaired, it should be washed, it must not be opened. Negative: The room was not cleaned. Question: Was the room cleaned? Where is rice grown? The doer is introduced by by: painted by Lesia. The tool or material usually takes with: cut with a knife. Irregular forms must be learned: build, built, built; write, wrote, written; take, took, taken.",
+			"example": "First ask: does the subject act or receive the action? If it receives, you need the passive. Then find the time: every day means present, yesterday means past, must or can means modal + be. Make be agree with the new subject: a letter is, letters are. Finally, put the main verb in the third form. To change an active sentence, start with its object and keep the same tense. In a text with gaps, look at what follows the gap: if there is no object after the verb and the subject cannot do the action itself, the passive is likely.",
+			"mistakes": "Task: make the sentence passive: \"People grow sunflowers in this region.\" Solution: the object is sunflowers, so it becomes the subject. The verb grow is in the Present Simple, and sunflowers is plural, so we need are. The third form of grow is grown. The word people adds nothing, so we leave it out. Answer: Sunflowers are grown in this region. Try it: \"Somebody broke the window yesterday.\" (Answer: The window was broken yesterday.)",
+			"practice": "Verbs without an object have no passive: we cannot say \"The accident was happened\", only \"The accident happened\". Do not forget be: not \"The house built in 1990\" as a full sentence, but \"was built\". Do not use the second form instead of the third: was written, not was wrote. After a modal there is no to and no -s: must be done, not must to be done or must is done. Born is used in the passive: I was born in Rivne.",
+			"related": "Modal verbs: obligation, advice, permission (#109); Past Simple or Past Continuous (#70); Relative clauses (#154)"
+		},
+		"ua": {
+			"idea": "Оголошення, новини, правила й науково-популярні тексти часто говорять про те, що відбувається з речами, а не про те, хто це робить: «The shop is closed on Sundays», «Phones must be switched off». Такі тексти трапляються в читанні та використанні мови на НМТ. Українською це часто передають формами «школу збудовано» або «тут продають квитки».",
+			"rules": "В активному реченні виконавець є підметом: «Our class planted these trees» (наш клас посадив ці дерева). У пасиві додаток переходить на перше місце й стає підметом: «These trees were planted by our class». Пасив уживають, коли виконавець невідомий, очевидний або менш важливий, ніж дія чи предмет. Час при цьому не зникає: він переходить у дієслово be. Порівняйте: «They repair bikes here» і «Bikes are repaired here» (тут ремонтують велосипеди); «They repaired my bike» і «My bike was repaired» (мій велосипед відремонтували).",
+			"method": "Пасив = be + третя форма (past participle). Present Simple: am, is, are + третя форма: «English is spoken here». Past Simple: was, were + третя форма: «The letters were sent». Модальні дієслова: модальне + be + третя форма: «It can be repaired», «it should be washed», «it must not be opened». Заперечення: «The room was not cleaned». Запитання: «Was the room cleaned?», «Where is rice grown?» Виконавця вводять прийменником by: painted by Lesia. Знаряддя чи матеріал зазвичай мають with: cut with a knife. Неправильні дієслова треба вивчити: build, built, built; write, wrote, written; take, took, taken.",
+			"example": "Спочатку запитайте: підмет діє чи зазнає дії? Якщо зазнає, потрібен пасив. Потім визначте час: every day указує на теперішній, yesterday на минулий, must чи can означають «модальне + be». Узгодьте be з новим підметом: a letter is, letters are. Нарешті поставте головне дієслово в третю форму. Щоб перетворити активне речення, почніть із його додатка й збережіть той самий час. У тексті з пропусками подивіться, що стоїть після пропуску: якщо після дієслова немає додатка, а підмет сам не може виконати цю дію, найімовірніше потрібен пасив.",
+			"mistakes": "Завдання: поставте речення в пасив: «People grow sunflowers in this region». Розв’язання: додаток sunflowers стає підметом. Дієслово grow стоїть у Present Simple, а sunflowers має множину, тому потрібно are. Третя форма grow: grown. Слово people нічого не додає, тому його випускаємо. Відповідь: Sunflowers are grown in this region. Спробуйте самі: «Somebody broke the window yesterday». (Відповідь: The window was broken yesterday.)",
+			"practice": "Дієслова без додатка не мають пасиву: не можна сказати «The accident was happened», лише «The accident happened». Не губіть be: «The house was built in 1990», а не «The house built in 1990» як повне речення. Не ставте другу форму замість третьої: was written, а не was wrote. Після модального дієслова немає ні to, ні -s: must be done, а не must to be done чи must is done. Слово born уживають у пасиві: «I was born in Rivne» (я народився в Рівному).",
+			"related": "Модальні дієслова: must, have to, should, can, may (#109); Past Simple і Past Continuous (#70); Відносні займенники who, which, that, whose, where (#154)"
+		}
+	}
+}

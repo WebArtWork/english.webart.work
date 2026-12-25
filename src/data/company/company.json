@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "English",
+	"title": "English | Learn it, practise it, prove it",
+	"description": "English for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"siteUrl": "https://english.webart.work",
+	"image": "https://english.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "English | Learn it, practise it, prove it",
+		"description": "English for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "English | Learn it, practise it, prove it",
+			"description": "English for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "English theories",
+			"description": "Explore all 30 English theories across 16 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short English theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full English theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "English practice",
+			"description": "English questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "English climb",
+			"description": "English questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "English World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How English handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the English learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for English.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your English profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/005-articles-a-an-the-and-no-article": {
+			"title": "Articles: a, an, the and no article",
+			"description": "An article stands before a noun and shows whether the listener knows which thing you mean. Use \"a\" or \"an\" for one thing that is new or is just one of many: \"I have a dog.\" Use \"th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/020-countable-and-uncountable-nouns-some-any-much-many": {
+			"title": "Countable and uncountable nouns: some, any, much, many",
+			"description": "Countable nouns can be counted and have a plural: one egg, two eggs. Uncountable nouns, such as water, money and advice, usually have no plural. Use \"many\" and \"a few\" with countab",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/031-comparative-and-superlative-adjectives": {
+			"title": "Comparative and superlative adjectives",
+			"description": "The comparative compares two people or things: \"A car is faster than a bike.\" The superlative picks one out of a group: \"This is the fastest car here.\" Short adjectives take -er an",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/066-present-simple-or-present-continuous": {
+			"title": "Present Simple or Present Continuous",
+			"description": "Present Simple tells about habits, routines and facts: \"I walk to school every day.\" Present Continuous tells about an action that is going on now or for a limited time: \"Look, I a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/070-past-simple-or-past-continuous": {
+			"title": "Past Simple or Past Continuous",
+			"description": "Past Simple names a finished action in the past: \"I called Olha yesterday.\" Past Continuous shows an action that was in progress at some past moment: \"At six I was doing my homewor",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/073-present-perfect-or-past-simple": {
+			"title": "Present Perfect or Past Simple",
+			"description": "The Present Perfect (have or has + past participle) connects a past action with now: I have lost my key, so I cannot open the door. The Past Simple tells about a finished past, oft",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/076-past-perfect-the-past-before-the-past": {
+			"title": "Past Perfect: the past before the past",
+			"description": "The Past Perfect (had + past participle) shows that one past action happened before another. Compare: When we arrived, the lesson started (it began at that moment or right after). ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/085-talking-about-the-future": {
+			"title": "Talking about the future",
+			"description": "English has several ways to speak about the future. Will is for a decision made at the moment of speaking, a promise, an offer or an opinion about the future: I'll help you. Be goi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/096-passive-voice-simple-tenses-and-modals": {
+			"title": "Passive voice: simple tenses and modals",
+			"description": "In the passive voice the subject does not do the action but receives it. The form is be + past participle: The school is cleaned every day. The museum was built in 1905. The homewo",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/109-modal-verbs-obligation-advice-permission": {
+			"title": "Modal verbs: obligation, advice, permission",
+			"description": "Modal verbs show what is necessary, wise, allowed or possible. Must and have to mean obligation: You must wear a helmet. Mustn't means it is forbidden, but don't have to means it i",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/122-zero-and-first-conditional": {
+			"title": "Zero and first conditional",
+			"description": "Conditional sentences show what happens if a condition is met. The zero conditional is for things that are always true: \"If you heat ice, it melts.\" The first conditional is for a ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/124-second-and-third-conditional": {
+			"title": "Second and third conditional",
+			"description": "The second and third conditionals describe situations that are not real. The second is about the present or future that we only imagine: \"If I had a dog, I would walk it every day\"",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/134-gerund-or-infinitive-after-verbs": {
+			"title": "Gerund or infinitive after verbs",
+			"description": "When one verb follows another, English needs a special form of the second one: the -ing form (gerund) or to + verb (infinitive). The first verb decides which. We say \"I enjoy readi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/144-reported-speech": {
+			"title": "Reported speech",
+			"description": "Reported speech tells what somebody said without repeating the exact words. After said or asked in the past, the tense usually moves one step back: \"I am busy\" becomes \"He said he ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/154-relative-clauses": {
+			"title": "Relative clauses",
+			"description": "A relative clause tells us more about a person, thing or place. Who is for people, which for things and animals, that for both, whose shows belonging, and where is for places: \"The",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/158-linking-words": {
+			"title": "Linking words",
+			"description": "Linking words show how two ideas are connected. \"Because\" gives a reason, \"so that\" gives a purpose, \"although\" and \"however\" show contrast, and \"so\" shows a result. Compare: \"I st",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/164-people-looks-character-and-relationships": {
+			"title": "People: looks, character and relationships",
+			"description": "To describe a person, you need words for three things: looks, character and relationships. Each has its own question. What does she look like? She is tall and has curly hair. What ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/170-health-and-lifestyle": {
+			"title": "Health and lifestyle",
+			"description": "This topic helps you say what is wrong, talk to a doctor and describe your habits. For many illnesses we use have: I have a headache, a sore throat, a cough. A part of the body can",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/175-school-and-education": {
+			"title": "School and education",
+			"description": "This topic is about subjects, places where we study and exams. You do your homework, take a test and get a grade (a mark in British English). The most important pair to remember is",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/177-jobs-and-careers": {
+			"title": "Jobs and careers",
+			"description": "This topic is about professions, looking for work and the qualities a good worker needs. You apply for a job, send your CV (also called a résumé) and go to an interview. Remember t",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/180-travel-and-transport": {
+			"title": "Travel and transport",
+			"description": "This topic covers transport, tickets, the airport and the hotel. We go by bus, by train or by plane, but on foot. You get on a bus and get into a car. Three words are easy to confu",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/182-nature-and-the-environment": {
+			"title": "Nature and the environment",
+			"description": "This topic gives you words for talking about the weather, animals, pollution and ways to protect nature. Learn them in phrases: \"heavy rain\", \"endangered species\", \"air pollution\",",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/192-noun-suffixes": {
+			"title": "Noun suffixes",
+			"description": "A suffix is a part added to the end of a word to make a new word. -tion and -ment usually turn verbs into nouns (\"invent, invention\", \"move, movement\"), -ness turns adjectives into",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/195-adjective-suffixes-and-negative-prefixes": {
+			"title": "Adjective suffixes and negative prefixes",
+			"description": "Suffixes help to make adjectives: \"careful\" means \"with care\", \"careless\" means \"without care\", \"washable\" means \"that can be washed\", and \"creative\" means \"able to create\". Ending",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/206-collocations-with-make-do-take-have": {
+			"title": "Collocations with make, do, take, have",
+			"description": "A collocation is a group of words that usually go together. English says \"make a mistake\", \"do homework\", \"take a photo\" and \"have breakfast\". A word-for-word translation from Ukra",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/213-common-phrasal-verbs": {
+			"title": "Common phrasal verbs",
+			"description": "A phrasal verb is a verb with a small word, a particle, which together often have a new meaning: \"look\" is «дивитися», but \"look after\" is «доглядати». Some phrasal verbs can be sp",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/230-reading-for-the-main-idea-headings": {
+			"title": "Reading for the main idea: headings",
+			"description": "A good heading tells what the whole paragraph is about, not one detail of it. Read the paragraph to the end, say its idea in your own words and only then look at the headings. The ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/233-scanning-matching-situations-to-notices": {
+			"title": "Scanning: matching situations to notices",
+			"description": "In this task you get descriptions of people with their needs and several short notices. You do not read every word: you look for the conditions. First underline what each person wa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/235-reading-for-detail-multiple-choice": {
+			"title": "Reading for detail: multiple choice",
+			"description": "These questions check what the text really says. Read the question, find the place in the text and compare every option with it. The right answer usually says the same in other wor",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/243-gapped-text-sentences-and-clauses": {
+			"title": "Gapped text: sentences and clauses",
+			"description": "In this task some sentences or parts of sentences are taken out of a text, and you put them back. Look at both sides of each gap. Pronouns, linking words and tenses are your clues:",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

@@ -1,0 +1,52 @@
+{
+	"n": 235,
+	"slug": "235-reading-for-detail-multiple-choice",
+	"title": {
+		"en": "Reading for detail: multiple choice",
+		"ua": "Запитання з вибором відповіді до тексту"
+	},
+	"short": {
+		"en": "These questions check what the text really says. Read the question, find the place in the text and compare every option with it. The right answer usually says the same in other words: \"she could not afford it\" may become \"it cost too much\". An option with words copied from the text can still be wrong.",
+		"ua": "Такі запитання перевіряють, що насправді сказано в тексті. Прочитайте запитання, знайдіть потрібне місце й порівняйте з ним кожен варіант. Правильна відповідь зазвичай каже те саме іншими словами: «she could not afford it» (їй це було не по кишені) може стати «it cost too much» (це коштувало надто дорого). А варіант зі словами, переписаними з тексту, все одно може бути хибним."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Multiple choice questions to a long text are a usual part of the reading tasks in the НМТ and in school tests. A clear method saves time and protects you from traps.",
+			"rules": "Every correct answer can be proved by a sentence or several sentences of the text. Your own knowledge and guesses do not count. Questions usually follow the order of the text, although a question about the whole text or the author's purpose needs all of it. Check why the other options fail: each of them has at least one detail that does not match.",
+			"method": "option (варіант відповіді), paraphrase (перефразування), evidence (доказ у тексті), distractor (хибний варіант). Four usual traps: an option with words from the text but another meaning; an option that is true in life but not said; an option that is only partly right; an option that says the opposite, often because of \"not\", \"hardly\", \"except\" or \"only\". Question words matter: \"why\" asks for a reason, \"what happened first\" asks for order, \"NOT true\" asks for the one false statement.",
+			"example": "1) Look through the text quickly to get the topic. 2) Read the question without the options and underline key words. 3) Find the place in the text and read a sentence before and after it. 4) Answer in your own words. 5) Choose the closest option and reject the others with a reason. If two options seem right, find the word that makes one of them false.",
+			"mistakes": "Text: \"Ivan wanted to take the bus to the match, but it was so crowded that he walked. He arrived ten minutes late and missed the only goal.\" Question: Why was Ivan late? A) The bus broke down. B) He went on foot. C) The match began early. D) He wanted to miss the goal. Solution: the text says \"he walked\" because the bus was crowded. \"Went on foot\" means \"walked\". A and C are not said, D is nonsense built from text words. Answer: B. Try it: \"Olia did not buy the dress, although she liked it.\" Did she like it? (Answer: yes, but she did not buy it.)",
+			"practice": "Do not choose an option only because you saw its words in the text. Do not stop at the first similar sentence: the writer may change the idea with \"but\" or \"later\". Watch the time: a person \"used to\" do something, so it may not be true now. If you do not know a word, try to guess it from the sentences around it; often you do not need it for the answer at all. Be careful with \"all\", \"never\" and \"always\": the text must really leave no exceptions.",
+			"related": "Reading for the main idea: headings (#230); Scanning: matching situations to notices (#233); Linking words (#158)"
+		},
+		"ua": {
+			"idea": "Запитання з вибором відповіді до довгого тексту є звичною частиною читання на НМТ та в шкільних контрольних. Чіткий спосіб роботи заощаджує час і береже від пасток. Він навчає читати уважно: відрізняти те, що написано, від того, що вам тільки здалося. Це потрібно й тоді, коли читаєте лист, інструкцію чи правила конкурсу.",
+			"rules": "Кожну правильну відповідь можна довести реченням або кількома реченнями тексту. Ваші власні знання й здогади не рахуються. Запитання зазвичай ідуть за порядком тексту, хоча запитання про весь текст чи мету автора потребує прочитати все. Тому перевіряйте не лише правильний варіант, а й те, чому не годяться інші: у кожному з них є хоч одна неточність.",
+			"method": "option (варіант відповіді), paraphrase (перефразування), evidence (доказ у тексті), distractor (хибний варіант). Чотири звичні пастки: варіант зі словами з тексту, але з іншим змістом; правдивий у житті, але не сказаний у тексті; правильний лише частково; протилежний за змістом, часто через «not», «hardly» (ледве, майже не), «except» (крім) чи «only» (лише). Важливе питальне слово: «why» питає про причину, «what happened first» про порядок, «NOT true» про єдине хибне твердження.",
+			"example": "1) Швидко перегляньте текст, щоб зрозуміти тему. 2) Прочитайте запитання без варіантів і підкресліть ключові слова. 3) Знайдіть місце в тексті та прочитайте речення до і після нього. 4) Дайте відповідь своїми словами. 5) Виберіть найближчий варіант, а інші відкиньте з поясненням. Якщо два варіанти здаються правильними, знайдіть слово, яке робить один із них хибним. Не витрачайте забагато часу на одне запитання: позначте його, рухайтеся далі й поверніться пізніше. Наступні запитання часто допомагають краще зрозуміти текст.",
+			"mistakes": "Текст: «Ivan wanted to take the bus to the match, but it was so crowded that he walked. He arrived ten minutes late and missed the only goal.» Запитання: Why was Ivan late? A) The bus broke down. B) He went on foot. C) The match began early. D) He wanted to miss the goal. Розв’язання: у тексті «he walked», бо автобус був переповнений. «Went on foot» означає «walked». A і C у тексті не сказано, D є нісенітницею зі слів тексту. Відповідь: B. Спробуйте самі: «Olia did not buy the dress, although she liked it.» Чи сподобалася їй сукня? (Відповідь: так, але вона її не купила.)",
+			"practice": "Не вибирайте варіант лише тому, що бачили ці слова в тексті. Не зупиняйтеся на першому схожому реченні: автор може змінити думку словами «but» чи «later». Стежте за часом: якщо людина «used to» щось робити (колись робила), то тепер це може бути не так. Якщо не знаєте слова, спробуйте вгадати його з сусідніх речень; часто для відповіді воно взагалі не потрібне. Обережно зі словами «all», «never» і «always»: такий варіант правильний, лише якщо текст справді не лишає винятків.",
+			"related": "Як дібрати заголовок до тексту (#230); Як зіставити ситуацію з оголошенням (#233); Слова-зв’язки: because, although, however, so that (#158)"
+		}
+	}
+}

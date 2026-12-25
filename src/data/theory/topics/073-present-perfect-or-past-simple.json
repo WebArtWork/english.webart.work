@@ -1,0 +1,52 @@
+{
+	"n": 73,
+	"slug": "073-present-perfect-or-past-simple",
+	"title": {
+		"en": "Present Perfect or Past Simple",
+		"ua": "Present Perfect і Past Simple"
+	},
+	"short": {
+		"en": "The Present Perfect (have or has + past participle) connects a past action with now: I have lost my key, so I cannot open the door. The Past Simple tells about a finished past, often with a time: I lost my key yesterday. If the sentence says when it happened and that time is over, use the Past Simple. If the result or experience matters now, use the Present Perfect, often with just, already, yet or ever.",
+		"ua": "Present Perfect (have або has + третя форма дієслова) пов’язує минулу дію з теперішнім: «I have lost my key» (я загубив ключ і досі його не маю). Past Simple розповідає про завершене минуле, часто з указаним часом: «I lost my key yesterday» (я загубив ключ учора). Якщо сказано, коли це було, і той час уже минув, беріть Past Simple. Якщо важливий результат або досвід на тепер, беріть Present Perfect, часто зі словами just, already, yet чи ever."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Ukrainian has one past form where English often chooses between two. «Я загубив ключ» can be \"I have lost my key\" (I still do not have it) or \"I lost my key on Monday\" (a story about Monday). НМТ tasks often test exactly this choice.",
+			"rules": "The Present Perfect looks at the past from the present: the action happened before now, and its result, experience or period still matters. The Past Simple puts the action in a time that is closed and separate from now. So the question is not how long ago it happened, but whether you are talking about then or about now.",
+			"method": "Present Perfect: have or has + past participle (I have seen, she has gone). Past Simple: the second form (saw, went) or -ed; questions and negatives use did. Past Simple time words: yesterday, last week, two days ago, in 2023, when I was five. Present Perfect words: just (a moment ago), already (earlier than expected), yet (in questions and negatives: until now), ever and never (in your whole life up to now). With since and for, a state that still continues takes the Present Perfect: I have known Ira since 2020. In American English, the Past Simple is also common with just, already and yet: I just ate. British school books prefer I have just eaten.",
+			"example": "First look for a finished time: yesterday, ago, last, in a past year, or a question with When. If you find one, choose the Past Simple. If there is no such time, ask: does the sentence speak about a result now, experience so far, or a period that is not over (today, this week, since Monday)? Then choose the Present Perfect. Finally, check the form: after have or has you need the third form.",
+			"mistakes": "Task: choose the right form: \"Marko (has visited / visited) Odesa in 2022, but he (has never been / was never) to Kharkiv.\" Solution: \"in 2022\" is a finished time, so the first verb is visited. The second part speaks about Marko's whole life up to now, so we need has never been. Answer: visited; has never been. Try it: \"We (saw / have seen) this film last Friday. I (haven't finished / didn't finish) my project yet, so I can't go out.\" (Answer: saw; haven't finished.)",
+			"practice": "Do not use the Present Perfect with a finished time: not \"I have seen him yesterday\" but \"I saw him yesterday\". A question with When takes the Past Simple: When did you come? After a Present Perfect question, the details usually go into the Past Simple: Have you been to Lviv? Yes, I went there last summer. Remember that been to means a visit and return, while gone to means the person is still away.",
+			"related": "Past Simple or Past Continuous (#70); Past Perfect: the past before the past (#76); Present Simple or Present Continuous (#66)"
+		},
+		"ua": {
+			"idea": "В українській мові є одна форма минулого часу там, де англійська часто вибирає з двох. «Я загубив ключ» може бути «I have lost my key» (ключа досі немає) або «I lost my key on Monday» (розповідь про понеділок). Саме цей вибір часто перевіряють завдання НМТ.",
+			"rules": "Present Perfect дивиться на минуле з теперішнього: дія відбулася до цього моменту, а її результат, досвід чи відповідний проміжок часу досі важливі. Past Simple переносить дію в час, який уже закрився й відокремлений від «зараз». Тож питання не в тому, як давно це сталося, а в тому, про що ви говорите: про «тоді» чи про «тепер».",
+			"method": "Present Perfect: have або has + третя форма (I have seen, she has gone). Past Simple: друга форма (saw, went) або закінчення -ed; запитання й заперечення утворюють з did. Слова для Past Simple: yesterday (учора), last week (минулого тижня), two days ago (два дні тому), in 2023, when I was five. Слова для Present Perfect: just (щойно), already (уже), yet (у запитаннях: уже; у запереченнях: ще не), ever і never (коли-небудь і ніколи протягом життя до цього моменту). Зі since (з певного моменту) та for (протягом) стан, який триває досі, виражають через Present Perfect: «I have known Ira since 2020» (я знаю Іру з 2020 року). В американській англійській з just, already, yet часто вживають і Past Simple: «I just ate». Британські шкільні підручники віддають перевагу «I have just eaten».",
+			"example": "Спочатку знайдіть завершений час: yesterday, ago, last, минулий рік або запитання з When. Якщо він є, вибирайте Past Simple. Якщо такого часу немає, запитайте себе: чи йдеться про результат зараз, досвід до цього моменту або проміжок, який ще не минув (today, this week, since Monday)? Тоді вибирайте Present Perfect. Наостанок перевірте форму: після have чи has потрібна третя форма.",
+			"mistakes": "Завдання: виберіть правильну форму: «Marko (has visited / visited) Odesa in 2022, but he (has never been / was never) to Kharkiv». Розв’язання: «in 2022» означає завершений час, тому перше дієслово visited. Друга частина говорить про все життя Марка до цього моменту, тому потрібно has never been. Відповідь: visited; has never been. Спробуйте самі: «We (saw / have seen) this film last Friday. I (haven’t finished / didn’t finish) my project yet, so I can’t go out». (Відповідь: saw; haven’t finished.)",
+			"practice": "Не вживайте Present Perfect із завершеним часом: не «I have seen him yesterday», а «I saw him yesterday». Запитання з When потребує Past Simple: «When did you come?» Після запитання в Present Perfect подробиці зазвичай повідомляють у Past Simple: «Have you been to Lviv? Yes, I went there last summer». Пам’ятайте: been to означає, що людина там побувала й повернулася, а gone to означає, що вона поїхала й ще не повернулася.",
+			"related": "Past Simple і Past Continuous (#70); Past Perfect: минуле перед минулим (#76); Present Simple і Present Continuous (#66)"
+		}
+	}
+}

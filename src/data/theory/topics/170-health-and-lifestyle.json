@@ -1,0 +1,52 @@
+{
+	"n": 170,
+	"slug": "170-health-and-lifestyle",
+	"title": {
+		"en": "Health and lifestyle",
+		"ua": "Здоров’я та спосіб життя"
+	},
+	"short": {
+		"en": "This topic helps you say what is wrong, talk to a doctor and describe your habits. For many illnesses we use have: I have a headache, a sore throat, a cough. A part of the body can hurt: My knee hurts. At the doctor’s you may get a prescription and take some medicine. A healthy lifestyle means that you get enough sleep, keep fit and give up bad habits.",
+		"ua": "Ця тема допомагає сказати, що вас турбує, поговорити з лікарем і описати свої звички. Багато нездужань називають із дієсловом have: «I have a headache» (У мене болить голова), «a sore throat», «a cough». Про частину тіла кажуть hurt: «My knee hurts» (Мені болить коліно). Лікар може виписати рецепт (prescription), а ви прийматимете ліки (take medicine). Здоровий спосіб життя означає достатньо спати, підтримувати форму й позбуватися шкідливих звичок."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "When you travel or take part in an exchange, you may need to explain that you feel unwell. In НМТ reading and use of English tasks, texts about sleep, stress, screen time and exercise use these words again and again.",
+			"rules": "There are three groups of words. Symptoms are signs that something is wrong. Words about treatment describe what the doctor and the patient do. Words about habits describe what we do every day to stay well. Health is a noun and healthy is an adjective: Sleep is good for your health. Eat healthy food.",
+			"method": "Symptoms: a headache (головний біль), a stomachache (біль у животі), a toothache (зубний біль), a sore throat (біль у горлі), a cough (кашель), a runny nose (нежить), a cold (застуда), the flu (грип), a temperature or a fever (жар), feel dizzy (відчувати запаморочення). Treatment: make an appointment (записатися на прийом), see a doctor (піти до лікаря), prescription (рецепт на ліки), medicine (ліки), pharmacy (аптека, in British English also chemist’s), recover (одужати). Habits: get enough sleep (достатньо спати), keep fit (підтримувати форму), work out (тренуватися), give up (кинути), stress (стрес). A prescription is the doctor’s paper for medicine, and a recipe tells you how to cook.",
+			"example": "Look at the word next to the gap. Words often go in pairs: take medicine, catch a cold, have a temperature, make an appointment. Then check the meaning of the whole situation. If someone cannot swallow, the problem is a sore throat. If someone is getting better, the word is recover.",
+			"mistakes": "Task: choose the right word. The doctor listened to my cough and wrote me a ___ for some syrup: recipe, prescription or receipt. Solution: the paper comes from a doctor and is needed for medicine. A recipe is for cooking, and a receipt shows that you have paid. Answer: prescription. Try it: You should ___ this medicine twice a day: drink, take or eat. (Answer: take.)",
+			"practice": "We say take medicine even when it is a liquid. With many symptoms English needs an article: I have a headache, I have a cold. A toothache and a stomachache are also used without it, especially in British English. We say My head hurts or I have a headache, not \"My head is ill\". Sick and ill both mean unwell, but in British English to be sick often means to vomit. A cough is what you do with your throat, and a cold is the illness that may cause it.",
+			"related": "Modal verbs: obligation, advice, permission (#109); Zero and first conditional (#122); Common phrasal verbs (#213)"
+		},
+		"ua": {
+			"idea": "Під час подорожі чи обміну школярами вам може знадобитися пояснити, що ви погано почуваєтеся. У завданнях НМТ на читання й використання мови тексти про сон, стрес, час перед екраном і рух щоразу спираються на ці слова.",
+			"rules": "Слова тут утворюють три групи. Симптоми є ознаками того, що щось не гаразд. Слова про лікування описують дії лікаря й пацієнта. Слова про звички називають те, що ми щодня робимо для доброго самопочуття. Health є іменником (здоров’я), а healthy прикметником (здоровий, корисний): «Sleep is good for your health». «Eat healthy food».",
+			"method": "Симптоми: a headache (головний біль), a stomachache (біль у животі), a toothache (зубний біль), a sore throat (біль у горлі), a cough (кашель), a runny nose (нежить), a cold (застуда), the flu (грип), a temperature або a fever (жар), feel dizzy (відчувати запаморочення). Лікування: make an appointment (записатися на прийом), see a doctor (піти до лікаря), prescription (рецепт на ліки), medicine (ліки), pharmacy (аптека, у британській англійській також chemist’s), recover (одужати). Звички: get enough sleep (достатньо спати), keep fit (підтримувати форму), work out (тренуватися), give up (кинути), stress (стрес). Prescription означає рецепт від лікаря, а recipe кулінарний рецепт.",
+			"example": "Подивіться на слово поруч із пропуском. Слова часто ходять парами: «take medicine», «catch a cold», «have a temperature», «make an appointment». Потім перевірте зміст усієї ситуації. Якщо людині боляче ковтати, у неї sore throat. Якщо їй уже краще й хвороба минає, підійде recover.",
+			"mistakes": "Завдання: виберіть слово. «The doctor listened to my cough and wrote me a ___ for some syrup»: recipe, prescription чи receipt. Розв’язання: папір дає лікар, і потрібен він для ліків. Recipe стосується приготування страв, а receipt є чеком про оплату. Відповідь: prescription. Спробуйте самі: «You should ___ this medicine twice a day»: drink, take чи eat. (Відповідь: take.)",
+			"practice": "Про ліки кажуть «take medicine», навіть якщо вони рідкі: дієслово drink тут не вживають. З багатьма симптомами потрібен артикль: «I have a headache», «I have a cold». Слова toothache і stomachache трапляються й без нього, особливо в британській англійській. Кажемо «My head hurts» або «I have a headache», а не «My head is ill». Sick та ill означають «хворий», але в британській англійській «to be sick» часто означає «блювати». Cough є кашлем, а cold застудою, яка може його спричинити.",
+			"related": "Модальні дієслова: must, have to, should, can, may (#109); Умовні речення нульового та першого типу (#122); Поширені фразові дієслова (#213)"
+		}
+	}
+}

@@ -1,0 +1,52 @@
+{
+	"n": 122,
+	"slug": "122-zero-and-first-conditional",
+	"title": {
+		"en": "Zero and first conditional",
+		"ua": "Умовні речення нульового та першого типу"
+	},
+	"short": {
+		"en": "Conditional sentences show what happens if a condition is met. The zero conditional is for things that are always true: \"If you heat ice, it melts.\" The first conditional is for a real possibility in the future: \"If it rains tomorrow, we will stay at home.\" After if, unless and when we use a present form, even when we are talking about the future. Will goes in the other part of the sentence.",
+		"ua": "Умовні речення показують, що станеться, якщо виконається умова. Нульовий тип описує те, що правдиве завжди: «If you heat ice, it melts» (якщо нагріти лід, він тане). Перший тип говорить про реальну можливість у майбутньому: «If it rains tomorrow, we will stay at home» (якщо завтра піде дощ, ми залишимося вдома). Після if, unless і when ставимо теперішній час, навіть коли мова про майбутнє. Will стоїть в іншій частині речення."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "We often talk about rules, plans, promises and warnings: what happens if you press a button, what you will do if the bus is late. Ukrainian uses the future tense in both parts of such a sentence, English does not. That is why this topic is a common source of mistakes and often appears in use of English tasks in the НМТ.",
+			"rules": "A conditional sentence has two parts: the condition (with if) and the result. In the zero conditional both parts are in Present Simple, because the result always follows: \"If you mix blue and yellow, you get green.\" In the first conditional the condition is possible and lies in the future: the if part takes a present form, the result takes will: \"If Olha calls, I will tell her.\" The order of the parts can change. A comma is needed when the if part comes first.",
+			"method": "Zero conditional: if + Present Simple, Present Simple. First conditional: if + Present Simple, will + base verb. The result may also have can, may, might or an imperative: \"If you are tired, go to bed.\" Unless means \"if not\": \"You will be late unless you hurry\" is the same as \"You will be late if you do not hurry\". When shows that we are sure the event will happen: \"When I get home, I will call you.\" If shows that it may or may not happen: \"If I get home early, I will call you.\"",
+			"example": "First ask what the sentence is about: a general fact or one future situation. For a fact, use Present Simple in both parts. For a future situation, find the part with if, when or unless and put a present form there. Then put will, can or an imperative in the other part. If you see unless, check the meaning: it already contains \"not\", so the verb after it is usually positive. Finally, do not forget the -s with he, she and it.",
+			"mistakes": "Task: choose the right forms: \"If Taras (will finish / finishes) his homework early, he (plays / will play) football with us this evening.\" Solution: this is one situation this evening, so it is the first conditional. The part with if takes Present Simple: finishes. The result takes will: will play. Answer: finishes; will play. Try it: \"We will not go to the lake unless the weather (is / will be) warm.\" and \"If you press this button, the screen (turns / turned) off. It always works like that.\" (Answer: is; turns.)",
+			"practice": "The most frequent mistake is will right after if, when or unless: not \"If I will have time\" but \"If I have time\". The second is a double negative: \"unless you don't hurry\" gives the wrong meaning. The third is mixing up if and when. Note that after if you may also meet other present forms, for example \"If you are waiting for Marta, sit down\", and polite requests with will, such as \"If you will wait a moment\". In basic tasks keep to the main rule. The second and third conditionals are a separate topic.",
+			"related": "Second and third conditional (#124); Talking about the future (#85); Linking words (#158)"
+		},
+		"ua": {
+			"idea": "Ми часто говоримо про правила, плани, обіцянки й попередження: що буде, якщо натиснути кнопку, що ви зробите, якщо автобус запізниться. Українською в обох частинах такого речення може стояти майбутній час: «Якщо я матиму час, я допоможу». В англійській так не можна. Тому тут часто помиляються, а завдання на ці форми трапляються в частині НМТ з використання мови.",
+			"rules": "Умовне речення має дві частини: умову (з if) та наслідок. У нульовому типі обидві частини стоять у Present Simple, бо наслідок настає завжди: «If you mix blue and yellow, you get green» (якщо змішати синій і жовтий, вийде зелений). У першому типі умова можлива й стосується майбутнього: у частині з if стоїть теперішній час, а в наслідку will: «If Olha calls, I will tell her» (якщо Ольга зателефонує, я їй скажу). Частини можна міняти місцями. Кому ставимо тоді, коли частина з if іде першою.",
+			"method": "Нульовий тип: if + Present Simple, Present Simple. Перший тип: if + Present Simple, will + основа дієслова. У наслідку також можуть бути can, may, might або наказовий спосіб: «If you are tired, go to bed» (якщо ви втомилися, лягайте спати). Unless означає «якщо не»: «You will be late unless you hurry» значить те саме, що «You will be late if you do not hurry». When показує, що подія точно станеться: «When I get home, I will call you» (коли прийду додому, зателефоную). If показує, що вона може статися, а може й ні: «If I get home early, I will call you».",
+			"example": "Спочатку визначте, про що речення: про загальний факт чи про одну майбутню ситуацію. Для факту візьміть Present Simple в обох частинах. Для майбутньої ситуації знайдіть частину з if, when або unless і поставте там теперішній час. Потім в іншій частині вживіть will, can або наказовий спосіб. Якщо бачите unless, перевірте зміст: заперечення вже є в самому слові, тому дієслово після нього зазвичай стверджувальне. Не забудьте про закінчення -s з he, she та it.",
+			"mistakes": "Завдання: виберіть правильні форми: «If Taras (will finish / finishes) his homework early, he (plays / will play) football with us this evening». Розв’язання: це одна ситуація сьогодні ввечері, отже перший тип. У частині з if потрібен Present Simple: finishes. У наслідку потрібне will: will play. Відповідь: finishes; will play. Спробуйте самі: «We will not go to the lake unless the weather (is / will be) warm» і «If you press this button, the screen (turns / turned) off. It always works like that». (Відповідь: is; turns.)",
+			"practice": "Найчастіша помилка: will одразу після if, when чи unless. Треба не «If I will have time», а «If I have time». Друга помилка: подвійне заперечення, бо «unless you don't hurry» спотворює зміст. Третя: плутанина між if та when, хоча українське «коли» й «якщо» теж означають різне. Після if трапляються й інші теперішні форми, наприклад «If you are waiting for Marta, sit down», а у ввічливих проханнях навіть will: «If you will wait a moment». У шкільних завданнях тримайтеся основного правила. Умовні речення другого й третього типу є окремою темою.",
+			"related": "Умовні речення другого та третього типу (#124); Майбутнє: will, be going to, Present Continuous (#85); Слова-зв’язки: because, although, however, so that (#158)"
+		}
+	}
+}

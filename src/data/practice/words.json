@@ -1,0 +1,1154 @@
+[
+	{
+		"id": "w164-1",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "tall",
+		"translation": "високий",
+		"example": "My brother is very *tall*: he can reach the top shelf without a chair."
+	},
+	{
+		"id": "w164-2",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "slim",
+		"translation": "стрункий",
+		"example": "She is *slim*, so the narrow jacket fits her well."
+	},
+	{
+		"id": "w164-3",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "curly",
+		"translation": "кучерявий",
+		"example": "Sofiia's hair is *curly*: it is full of small rings."
+	},
+	{
+		"id": "w164-4",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "freckles",
+		"translation": "веснянки",
+		"example": "Every summer small brown *freckles* appear on my nose."
+	},
+	{
+		"id": "w164-5",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "good-looking",
+		"translation": "вродливий",
+		"example": "He is so *good-looking* that a magazine asked to take his photo."
+	},
+	{
+		"id": "w164-6",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "kind",
+		"translation": "добрий",
+		"example": "Our neighbor is very *kind*: she helps everyone and never hurts anybody."
+	},
+	{
+		"id": "w164-7",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "friendly",
+		"translation": "приязний",
+		"example": "The new girl is *friendly*: she smiles and chats with everybody."
+	},
+	{
+		"id": "w164-8",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "shy",
+		"translation": "сором’язливий",
+		"example": "Danylo is *shy* and turns red when strangers speak to him."
+	},
+	{
+		"id": "w164-9",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "confident",
+		"translation": "упевнений у собі",
+		"example": "Olha is *confident*: she is sure she can speak in front of the whole school."
+	},
+	{
+		"id": "w164-10",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "generous",
+		"translation": "щедрий",
+		"example": "My uncle is *generous*: he loves giving presents and sharing what he has."
+	},
+	{
+		"id": "w164-11",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "lazy",
+		"translation": "лінивий",
+		"example": "Our cat is so *lazy* that it sleeps all day and will not even play."
+	},
+	{
+		"id": "w164-12",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "hard-working",
+		"translation": "працьовитий",
+		"example": "Marta is *hard-working*: she studies for hours and never gives up a task."
+	},
+	{
+		"id": "w164-13",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "reliable",
+		"translation": "надійний",
+		"example": "You can trust Maksym to do what he promised: he is very *reliable*."
+	},
+	{
+		"id": "w164-14",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "honest",
+		"translation": "чесний",
+		"example": "Be *honest* and tell me the truth about the broken cup."
+	},
+	{
+		"id": "w164-15",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "cheerful",
+		"translation": "веселий",
+		"example": "Grandpa is always *cheerful*: he laughs, sings and jokes."
+	},
+	{
+		"id": "w164-16",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "polite",
+		"translation": "ввічливий",
+		"example": "It is *polite* to say \"thank you\" when someone helps you."
+	},
+	{
+		"id": "w164-17",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "rude",
+		"translation": "грубий",
+		"example": "It was *rude* of him to shout at the old woman."
+	},
+	{
+		"id": "w164-18",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "stubborn",
+		"translation": "впертий",
+		"example": "He is so *stubborn* that he never changes his mind."
+	},
+	{
+		"id": "w164-19",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "make friends with",
+		"translation": "подружитися з",
+		"example": "I want to *make friends with* the new boy, so I will invite him to play."
+	},
+	{
+		"id": "w164-20",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "get on well with",
+		"translation": "мати добрі стосунки з",
+		"example": "I *get on well with* my cousins: we never quarrel."
+	},
+	{
+		"id": "w164-21",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "have an argument",
+		"translation": "посваритися",
+		"example": "We often *have an argument* about who should wash the dishes, and both get angry."
+	},
+	{
+		"id": "w164-22",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "make up",
+		"translation": "помиритися",
+		"example": "The girls quarreled, but they *made up* and are friends again."
+	},
+	{
+		"id": "w164-23",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "look after",
+		"translation": "доглядати",
+		"example": "I *look after* my little brother while Mom is at work."
+	},
+	{
+		"id": "w164-24",
+		"theory": 164,
+		"group": "vocabulary-by-theme",
+		"word": "take after",
+		"translation": "бути схожим на когось із рідних",
+		"example": "I *take after* my father: we have the same nose and the same temper."
+	},
+	{
+		"id": "w170-1",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "headache",
+		"translation": "головний біль",
+		"example": "The music was so loud that I got a *headache*."
+	},
+	{
+		"id": "w170-2",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "stomachache",
+		"translation": "біль у животі",
+		"example": "He ate ten green apples and now has a *stomachache*."
+	},
+	{
+		"id": "w170-3",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "toothache",
+		"translation": "зубний біль",
+		"example": "I must see a dentist because I have a *toothache*."
+	},
+	{
+		"id": "w170-4",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "sore throat",
+		"translation": "біль у горлі",
+		"example": "I have a *sore throat*, so it hurts to swallow."
+	},
+	{
+		"id": "w170-5",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "cough",
+		"translation": "кашель",
+		"example": "Her dry *cough* kept her awake and made her chest ache."
+	},
+	{
+		"id": "w170-6",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "runny nose",
+		"translation": "нежить",
+		"example": "I need tissues all the time because of my *runny nose*."
+	},
+	{
+		"id": "w170-7",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "cold",
+		"translation": "застуда",
+		"example": "I caught a *cold* in the rain and started sneezing."
+	},
+	{
+		"id": "w170-8",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "flu",
+		"translation": "грип",
+		"example": "Half the class is in bed with the *flu*, which spreads every winter."
+	},
+	{
+		"id": "w170-9",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "temperature",
+		"translation": "температура, жар",
+		"example": "The thermometer showed 39, so I had a high *temperature*."
+	},
+	{
+		"id": "w170-10",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "dizzy",
+		"translation": "той, у кого паморочиться в голові",
+		"example": "I stood up too fast and felt *dizzy*, as if the room was spinning."
+	},
+	{
+		"id": "w170-11",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "hurt",
+		"translation": "боліти",
+		"example": "My knee *hurts* when I climb stairs."
+	},
+	{
+		"id": "w170-12",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "patient",
+		"translation": "пацієнт",
+		"example": "The doctor asked the next *patient* to come in."
+	},
+	{
+		"id": "w170-13",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "appointment",
+		"translation": "запис на прийом",
+		"example": "I have an *appointment* with the dentist at 10 o'clock on Friday."
+	},
+	{
+		"id": "w170-14",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "prescription",
+		"translation": "рецепт на ліки",
+		"example": "You cannot buy these pills without a doctor's *prescription*."
+	},
+	{
+		"id": "w170-15",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "medicine",
+		"translation": "ліки",
+		"example": "Take this *medicine* three times a day to treat your cough."
+	},
+	{
+		"id": "w170-16",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "pharmacy",
+		"translation": "аптека",
+		"example": "Buy the pills at the *pharmacy* next to the clinic."
+	},
+	{
+		"id": "w170-17",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "recover",
+		"translation": "одужати",
+		"example": "It took him a month to *recover* and feel healthy again after the illness."
+	},
+	{
+		"id": "w170-18",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "healthy",
+		"translation": "здоровий",
+		"example": "Vegetables are *healthy* food that is good for your body."
+	},
+	{
+		"id": "w170-19",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "get enough sleep",
+		"translation": "достатньо спати",
+		"example": "If you *get enough sleep*, you will not feel tired in the morning."
+	},
+	{
+		"id": "w170-20",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "keep fit",
+		"translation": "підтримувати форму",
+		"example": "I jog every morning to *keep fit*."
+	},
+	{
+		"id": "w170-21",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "work out",
+		"translation": "тренуватися",
+		"example": "They *work out* at the gym to make their muscles stronger."
+	},
+	{
+		"id": "w170-22",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "give up",
+		"translation": "кинути (звичку)",
+		"example": "My dad decided to *give up* smoking and has not had a cigarette since."
+	},
+	{
+		"id": "w170-23",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "stress",
+		"translation": "стрес",
+		"example": "Exams cause a lot of *stress*, so students feel nervous and worried."
+	},
+	{
+		"id": "w170-24",
+		"theory": 170,
+		"group": "vocabulary-by-theme",
+		"word": "habit",
+		"translation": "звичка",
+		"example": "Biting your nails is a bad *habit* that you repeat without thinking."
+	},
+	{
+		"id": "w175-1",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "subject",
+		"translation": "навчальний предмет",
+		"example": "Math is my favorite *subject* at school."
+	},
+	{
+		"id": "w175-2",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "schedule",
+		"translation": "розклад",
+		"example": "According to the *schedule*, the first lesson starts at 8:30."
+	},
+	{
+		"id": "w175-3",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "break",
+		"translation": "перерва",
+		"example": "We eat our sandwiches during the *break* between lessons."
+	},
+	{
+		"id": "w175-4",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "homework",
+		"translation": "домашнє завдання",
+		"example": "The teacher gave us *homework* to finish in the evening."
+	},
+	{
+		"id": "w175-5",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "take an exam",
+		"translation": "складати іспит",
+		"example": "You must be there at nine to *take an exam* and answer all its questions."
+	},
+	{
+		"id": "w175-6",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "pass",
+		"translation": "скласти (успішно)",
+		"example": "I hope to *pass* the test with a good result."
+	},
+	{
+		"id": "w175-7",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "fail",
+		"translation": "не скласти",
+		"example": "If you do not study, you may *fail* the exam and have to take it again."
+	},
+	{
+		"id": "w175-8",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "revise",
+		"translation": "повторювати вивчене",
+		"example": "I need to *revise* all the old topics before Friday's test."
+	},
+	{
+		"id": "w175-9",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "grade",
+		"translation": "оцінка",
+		"example": "She got the highest *grade*, 12, for her essay."
+	},
+	{
+		"id": "w175-10",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "learn",
+		"translation": "вивчати, засвоювати",
+		"example": "Children *learn* to read in the first grade."
+	},
+	{
+		"id": "w175-11",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "teach",
+		"translation": "навчати",
+		"example": "My mom can *teach* me how to cook."
+	},
+	{
+		"id": "w175-12",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "kindergarten",
+		"translation": "дитячий садок",
+		"example": "My brother is four, so he goes to *kindergarten*."
+	},
+	{
+		"id": "w175-13",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "primary school",
+		"translation": "початкова школа",
+		"example": "Children go to *primary school* when they are about six, before secondary school."
+	},
+	{
+		"id": "w175-14",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "university",
+		"translation": "університет",
+		"example": "After school my sister wants to get a degree at a *university*."
+	},
+	{
+		"id": "w175-15",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "boarding school",
+		"translation": "школа-інтернат",
+		"example": "He lives at a *boarding school* and comes home only at weekends."
+	},
+	{
+		"id": "w175-16",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "library",
+		"translation": "бібліотека",
+		"example": "You can borrow books from the school *library*."
+	},
+	{
+		"id": "w175-17",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "gym",
+		"translation": "спортзала",
+		"example": "It is raining, so we will play basketball in the *gym*."
+	},
+	{
+		"id": "w175-18",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "principal",
+		"translation": "директор школи",
+		"example": "The *principal* is in charge of the whole school."
+	},
+	{
+		"id": "w175-19",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "pupil",
+		"translation": "учень",
+		"example": "Every *pupil* in our class has their own desk."
+	},
+	{
+		"id": "w175-20",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "attend",
+		"translation": "відвідувати (заняття)",
+		"example": "All students must *attend* classes; missing them is not allowed."
+	},
+	{
+		"id": "w175-21",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "term",
+		"translation": "семестр",
+		"example": "In our school the first *term* ends in December."
+	},
+	{
+		"id": "w175-22",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "make a mistake",
+		"translation": "зробити помилку",
+		"example": "Be careful not to *make a mistake* in the spelling."
+	},
+	{
+		"id": "w175-23",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "chemistry",
+		"translation": "хімія",
+		"example": "In *chemistry* we learned why iron turns into rust."
+	},
+	{
+		"id": "w175-24",
+		"theory": 175,
+		"group": "vocabulary-by-theme",
+		"word": "diploma",
+		"translation": "диплом",
+		"example": "After finishing college, she received her *diploma*."
+	},
+	{
+		"id": "w177-1",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "engineer",
+		"translation": "інженер",
+		"example": "The *engineer* designed a strong new bridge."
+	},
+	{
+		"id": "w177-2",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "nurse",
+		"translation": "медична сестра або брат",
+		"example": "The *nurse* gave me an injection at the hospital before the doctor came."
+	},
+	{
+		"id": "w177-3",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "vet",
+		"translation": "ветеринар",
+		"example": "We took our sick dog to the *vet*."
+	},
+	{
+		"id": "w177-4",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "lawyer",
+		"translation": "юрист",
+		"example": "A *lawyer* explained our rights in court."
+	},
+	{
+		"id": "w177-5",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "accountant",
+		"translation": "бухгалтер",
+		"example": "The *accountant* checks all the company's money, taxes and bills."
+	},
+	{
+		"id": "w177-6",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "electrician",
+		"translation": "електрик",
+		"example": "The lights went out, so we called an *electrician*."
+	},
+	{
+		"id": "w177-7",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "plumber",
+		"translation": "сантехнік",
+		"example": "A *plumber* came to repair the leaking pipe."
+	},
+	{
+		"id": "w177-8",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "chef",
+		"translation": "шеф-кухар",
+		"example": "The *chef* of the restaurant created a new soup."
+	},
+	{
+		"id": "w177-9",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "firefighter",
+		"translation": "пожежник",
+		"example": "A *firefighter* carried the child out of the burning house."
+	},
+	{
+		"id": "w177-10",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "journalist",
+		"translation": "журналіст",
+		"example": "The *journalist* wrote a newspaper article about our school."
+	},
+	{
+		"id": "w177-11",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "employer",
+		"translation": "роботодавець",
+		"example": "My *employer* pays me on the first day of each month."
+	},
+	{
+		"id": "w177-12",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "employee",
+		"translation": "найманий працівник",
+		"example": "The company has one owner and only one hired *employee*, who gets a salary from her."
+	},
+	{
+		"id": "w177-13",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "vacancy",
+		"translation": "вакансія",
+		"example": "There is a *vacancy* at the café: they need a new waiter."
+	},
+	{
+		"id": "w177-14",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "apply for",
+		"translation": "подавати заяву (на посаду)",
+		"example": "I will *apply for* the job by sending my CV."
+	},
+	{
+		"id": "w177-15",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "CV",
+		"translation": "резюме",
+		"example": "List your education and skills in your *CV* and send it to the company."
+	},
+	{
+		"id": "w177-16",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "interview",
+		"translation": "співбесіда",
+		"example": "At the job *interview* the manager asked me many questions."
+	},
+	{
+		"id": "w177-17",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "salary",
+		"translation": "зарплата",
+		"example": "Her monthly *salary* is paid to her bank card."
+	},
+	{
+		"id": "w177-18",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "earn",
+		"translation": "заробляти",
+		"example": "Students can *earn* some money by walking dogs."
+	},
+	{
+		"id": "w177-19",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "experience",
+		"translation": "досвід",
+		"example": "He has worked as a driver for years and has a lot of *experience*."
+	},
+	{
+		"id": "w177-20",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "part-time",
+		"translation": "з неповною зайнятістю",
+		"example": "She has a *part-time* job: just three hours a day."
+	},
+	{
+		"id": "w177-21",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "promotion",
+		"translation": "підвищення по службі",
+		"example": "After the *promotion* he became the head of the team."
+	},
+	{
+		"id": "w177-22",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "retire",
+		"translation": "вийти на пенсію",
+		"example": "Grandma plans to *retire* at sixty and stop working."
+	},
+	{
+		"id": "w177-23",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "punctual",
+		"translation": "пунктуальний",
+		"example": "Be *punctual*: the meeting starts exactly at nine, so do not be late."
+	},
+	{
+		"id": "w177-24",
+		"theory": 177,
+		"group": "vocabulary-by-theme",
+		"word": "responsible",
+		"translation": "відповідальний",
+		"example": "A *responsible* worker does the job carefully and admits their own mistakes."
+	},
+	{
+		"id": "w180-1",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "coach",
+		"translation": "міжміський автобус",
+		"example": "We went from Kyiv to Krakow by *coach*, a comfortable long-distance bus."
+	},
+	{
+		"id": "w180-2",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "subway",
+		"translation": "метро",
+		"example": "The *subway* runs under the city, so there are no traffic jams."
+	},
+	{
+		"id": "w180-3",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "get on",
+		"translation": "сісти (в автобус, потяг)",
+		"example": "Let the passengers leave the bus before you *get on*."
+	},
+	{
+		"id": "w180-4",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "get off",
+		"translation": "вийти (з автобуса, потяга)",
+		"example": "We *get off* the tram at the last stop and walk home."
+	},
+	{
+		"id": "w180-5",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "miss",
+		"translation": "запізнитися (на транспорт)",
+		"example": "Hurry up, or we will *miss* the train and have to wait for the next one."
+	},
+	{
+		"id": "w180-6",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "fare",
+		"translation": "плата за проїзд",
+		"example": "The bus *fare* has gone up, so each ride costs more now."
+	},
+	{
+		"id": "w180-7",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "one-way ticket",
+		"translation": "квиток в один бік",
+		"example": "He is moving abroad for good, so he bought a *one-way ticket*."
+	},
+	{
+		"id": "w180-8",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "platform",
+		"translation": "платформа",
+		"example": "The train to Lviv leaves from *platform* 3."
+	},
+	{
+		"id": "w180-9",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "flight",
+		"translation": "авіарейс",
+		"example": "Our *flight* number is shown on the airport screen."
+	},
+	{
+		"id": "w180-10",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "luggage",
+		"translation": "багаж",
+		"example": "We put all our *luggage*, two suitcases and a backpack, into the car."
+	},
+	{
+		"id": "w180-11",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "boarding pass",
+		"translation": "посадковий талон",
+		"example": "Show your *boarding pass* at the gate to get on the plane."
+	},
+	{
+		"id": "w180-12",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "gate",
+		"translation": "вихід на посадку",
+		"example": "Passengers for Rome, please go to *gate* 12."
+	},
+	{
+		"id": "w180-13",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "take off",
+		"translation": "злітати",
+		"example": "We watched the plane *take off* and rise into the sky."
+	},
+	{
+		"id": "w180-14",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "land",
+		"translation": "приземлятися",
+		"example": "The plane will *land* in ten minutes, so fasten your seat belts."
+	},
+	{
+		"id": "w180-15",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "delay",
+		"translation": "затримка",
+		"example": "There is a two-hour *delay*, so the train will leave later than planned."
+	},
+	{
+		"id": "w180-16",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "check in",
+		"translation": "зареєструватися",
+		"example": "When we arrive at the hotel, we *check in* and get our key."
+	},
+	{
+		"id": "w180-17",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "check out",
+		"translation": "виселитися з готелю",
+		"example": "Guests must *check out* and return the key before noon on the day they leave."
+	},
+	{
+		"id": "w180-18",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "book",
+		"translation": "забронювати",
+		"example": "You should *book* a room in advance, or the hotel may be full."
+	},
+	{
+		"id": "w180-19",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "reception",
+		"translation": "стійка реєстрації",
+		"example": "Ask for another towel at the hotel *reception*."
+	},
+	{
+		"id": "w180-20",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "double room",
+		"translation": "двомісний номер",
+		"example": "My parents stayed in a *double room* with one big bed."
+	},
+	{
+		"id": "w180-21",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "trip",
+		"translation": "поїздка",
+		"example": "Our class went on a one-day *trip* to Kaniv and came back in the evening."
+	},
+	{
+		"id": "w180-22",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "journey",
+		"translation": "дорога, переїзд",
+		"example": "The train *journey* from Uzhhorod to Kharkiv takes many hours."
+	},
+	{
+		"id": "w180-23",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "travel",
+		"translation": "подорожування",
+		"example": "Air *travel* is faster than going by sea."
+	},
+	{
+		"id": "w180-24",
+		"theory": 180,
+		"group": "vocabulary-by-theme",
+		"word": "passenger",
+		"translation": "пасажир",
+		"example": "Every *passenger* on the bus must have a ticket."
+	},
+	{
+		"id": "w182-1",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "environment",
+		"translation": "довкілля",
+		"example": "Cars and factories can damage the *environment* we live in."
+	},
+	{
+		"id": "w182-2",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "forecast",
+		"translation": "прогноз погоди",
+		"example": "The *forecast* says it will snow in Lviv tomorrow."
+	},
+	{
+		"id": "w182-3",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "mild",
+		"translation": "м’який (про клімат чи зиму)",
+		"example": "The winter was so *mild* that we never wore warm hats."
+	},
+	{
+		"id": "w182-4",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "heatwave",
+		"translation": "хвиля спеки",
+		"example": "During the July *heatwave* it was 38 degrees for a week."
+	},
+	{
+		"id": "w182-5",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "drought",
+		"translation": "посуха",
+		"example": "Because of the *drought*, it has not rained for months and the wells are dry."
+	},
+	{
+		"id": "w182-6",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "flood",
+		"translation": "повінь",
+		"example": "After the *flood*, the streets were under a meter of river water."
+	},
+	{
+		"id": "w182-7",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "fog",
+		"translation": "туман",
+		"example": "The *fog* was so thick that we could not see the bus stop across the road."
+	},
+	{
+		"id": "w182-8",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "frost",
+		"translation": "мороз, паморозь",
+		"example": "A night *frost* covered the grass with white ice."
+	},
+	{
+		"id": "w182-9",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "shower",
+		"translation": "короткий дощ, злива",
+		"example": "It was only a short *shower*, so the sun came out after ten minutes."
+	},
+	{
+		"id": "w182-10",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "wildlife",
+		"translation": "дика природа",
+		"example": "The park is home to *wildlife* such as deer, foxes and owls."
+	},
+	{
+		"id": "w182-11",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "species",
+		"translation": "вид (тварин чи рослин)",
+		"example": "Over a hundred *species* of birds live near this lake."
+	},
+	{
+		"id": "w182-12",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "endangered",
+		"translation": "під загрозою зникнення",
+		"example": "The lynx is *endangered* here: very few of these cats are left."
+	},
+	{
+		"id": "w182-13",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "habitat",
+		"translation": "середовище існування",
+		"example": "The forest is the natural *habitat* of the brown bear."
+	},
+	{
+		"id": "w182-14",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "nest",
+		"translation": "гніздо",
+		"example": "A stork built a *nest* on the roof and laid four eggs in it."
+	},
+	{
+		"id": "w182-15",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "protect",
+		"translation": "захищати",
+		"example": "We built a fence to *protect* the young trees from goats."
+	},
+	{
+		"id": "w182-16",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "pollution",
+		"translation": "забруднення",
+		"example": "Smoke from old cars causes air *pollution*."
+	},
+	{
+		"id": "w182-17",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "litter",
+		"translation": "сміття, покинуте на землі",
+		"example": "Please put your wrapper in the bin and do not drop *litter* on the grass."
+	},
+	{
+		"id": "w182-18",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "waste",
+		"translation": "відходи",
+		"example": "Our family sorts household *waste* into paper, glass and plastic."
+	},
+	{
+		"id": "w182-19",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "recycle",
+		"translation": "переробляти (вторинно)",
+		"example": "The factory can *recycle* old bottles into new glass."
+	},
+	{
+		"id": "w182-20",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "reuse",
+		"translation": "використовувати повторно",
+		"example": "We wash the jars and *reuse* them for jam every summer."
+	},
+	{
+		"id": "w182-21",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "reduce",
+		"translation": "зменшувати",
+		"example": "To *reduce* the amount of trash, buy fewer things in plastic."
+	},
+	{
+		"id": "w182-22",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "renewable",
+		"translation": "відновлюваний",
+		"example": "Sun and wind are *renewable* sources of energy because they never run out."
+	},
+	{
+		"id": "w182-23",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "harm",
+		"translation": "шкодити",
+		"example": "Loud fireworks can *harm* birds and frighten dogs."
+	},
+	{
+		"id": "w182-24",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "plant",
+		"translation": "садити",
+		"example": "In April our class will *plant* twenty young oaks near the school."
+	}
+]
